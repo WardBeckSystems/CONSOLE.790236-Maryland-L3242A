@@ -1,0 +1,60 @@
+{
+ "drawing": "Consoles/1970-1979/790236 - Maryland L3242A/1979 - 790236 - 790236-04-017 - CONSOLE EAR VIEW SHBWING COMPBNENT LAYOUT.jpg",
+ "version": 1,
+ "trace": "_traces/1ed13833678ebb09.svg",
+ "sheet": {
+  "number": "790236-04-017",
+  "title": "Console Ear View Shbwing Compbnent Layout",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 90,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [-0.2, -0.1, 365.5, 286.7],
+ "outlines": {
+  "line": {"rings": 363, "straight": {"n": 4252, "mm": 7293.9}, "curved": {"n": 681, "mm": 909.0}},
+  "text": {"rings": 61, "straight": {"n": 476, "mm": 615.0}, "curved": {"n": 146, "mm": 216.1}}
+ },
+ "circles": [
+  {"c": [217.2, 11.4], "r": 2.0, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [250.4, 38.1], "r": 1.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [235.9, 11.9], "r": 1.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [18.6, 173.2, 32.8, 177.7], "w": 14.2, "h": 4.5, "from": "ring"},
+  {"mm": [33.0, 129.4, 49.4, 177.7], "w": 16.4, "h": 48.3, "from": "ring"},
+  {"mm": [49.7, 135.2, 82.0, 172.9], "w": 32.4, "h": 37.8, "from": "ring"},
+  {"mm": [18.5, 135.0, 33.2, 172.8], "w": 14.7, "h": 37.8, "from": "ring"},
+  {"mm": [18.8, 129.5, 33.0, 134.9], "w": 14.2, "h": 5.4, "from": "ring"},
+  {"mm": [49.9, 129.4, 82.0, 134.9], "w": 32.2, "h": 5.6, "from": "ring"},
+  {"mm": [280.7, 63.7, 293.4, 70.0], "w": 12.7, "h": 6.3, "from": "ring"},
+  {"mm": [214.8, 63.0, 280.2, 69.7], "w": 65.4, "h": 6.7, "from": "ring"},
+  {"mm": [187.8, 63.0, 200.8, 69.1], "w": 13.0, "h": 6.1, "from": "ring"},
+  {"mm": [201.4, 63.0, 214.2, 69.1], "w": 12.7, "h": 6.0, "from": "ring"},
+  {"mm": [155.0, 44.3, 293.4, 62.8], "w": 138.4, "h": 18.5, "from": "ring"},
+  {"mm": [222.8, 51.8, 227.8, 55.5], "w": 5.0, "h": 3.7, "from": "ring"},
+  {"mm": [188.0, 18.1, 293.6, 45.1], "w": 105.6, "h": 27.0, "from": "ring"},
+  {"mm": [155.0, 37.8, 187.7, 44.0], "w": 32.7, "h": 6.3, "from": "ring"},
+  {"mm": [155.0, 31.1, 187.6, 37.6], "w": 32.7, "h": 6.5, "from": "ring"},
+  {"mm": [155.0, 24.6, 187.6, 30.7], "w": 32.6, "h": 6.0, "from": "ring"},
+  {"mm": [155.0, 18.1, 187.6, 24.2], "w": 32.7, "h": 6.0, "from": "ring"},
+  {"mm": [267.9, 5.8, 293.9, 18.6], "w": 26.0, "h": 12.7, "from": "ring"},
+  {"mm": [201.7, 5.1, 267.5, 18.4], "w": 65.8, "h": 13.3, "from": "ring"},
+  {"mm": [188.3, 5.2, 201.2, 17.7], "w": 13.0, "h": 12.5, "from": "ring"},
+  {"mm": [155.0, 5.0, 187.6, 17.5], "w": 32.6, "h": 12.5, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 790236-04-017, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 90°",
+  "- **Ink extent:** 0–366 mm across, 0–287 mm up",
+  "- **Outlines:** line 363 rings, 4,252 straight (7,294 mm) / 681 curved (909 mm); text 61 rings, 476 straight (615 mm) / 146 curved (216 mm)",
+  "- **Circles and arcs:** 3 circles, 0 arcs; largest r 2.0 @ (217.2, 11.4), r 1.9 @ (250.4, 38.1), r 1.9 @ (235.9, 11.9)",
+  "- **Closed boxes:** 21"
+ ]
+}

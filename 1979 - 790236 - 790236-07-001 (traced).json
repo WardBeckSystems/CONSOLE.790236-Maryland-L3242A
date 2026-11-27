@@ -1,0 +1,50 @@
+{
+ "drawing": "Consoles/1970-1979/790236 - Maryland L3242A/1979 - 790236 - 790236-07-001.jpg",
+ "version": 1,
+ "trace": "_traces/1f4e5343dcf87418.svg",
+ "sheet": {
+  "number": "790236-07-001",
+  "title": "",
+  "dtype": "07",
+  "type": "artwork",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [2000, 1413],
+  "mm": [431.8, 305.1],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 405.7, 305.1],
+ "outlines": {
+  "line": {"rings": 874, "straight": {"n": 8524, "mm": 10932.4}, "curved": {"n": 2430, "mm": 2792.8}},
+  "text": {"rings": 213, "straight": {"n": 1826, "mm": 1939.0}, "curved": {"n": 687, "mm": 815.6}}
+ },
+ "circles": [
+  {"c": [202.0, 13.3], "r": 4.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [359.2, 13.6], "r": 4.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [44.0, 14.2], "r": 4.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [15.8, 129.5, 17.9, 132.3], "w": 2.2, "h": 2.8, "from": "ring"},
+  {"mm": [14.9, 55.9, 19.2, 60.5], "w": 4.3, "h": 4.5, "from": "ring"}
+ ],
+ "text": {"words": 2, "lines": [{"mm": [49.4, 237.9, 86.1, 274.1], "text": "lu"}, {"mm": [38.9, 175.1, 59.4, 201.5], "text": "12"}]},
+ "dots": [
+  {"c": [203.9, 257.8], "r": 0.8, "lines": 0},
+  {"c": [141.6, 220.4], "r": 0.7, "lines": 0},
+  {"c": [93.8, 167.9], "r": 0.8, "lines": 0},
+  {"c": [18.3, 134.8], "r": 0.6, "lines": 0},
+  {"c": [368.2, 105.5], "r": 0.8, "lines": 0},
+  {"c": [254.5, 52.6], "r": 0.7, "lines": 0}
+ ],
+ "summary": [
+  "- **Sheet:** artwork 790236-07-001, size B (assumed) 432 × 305 mm, 2000 × 1413 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–406 mm across, 0–305 mm up",
+  "- **Outlines:** line 874 rings, 8,524 straight (10,932 mm) / 2,430 curved (2,793 mm); text 213 rings, 1,826 straight (1,939 mm) / 687 curved (816 mm)",
+  "- **Circles and arcs:** 3 circles, 0 arcs; largest r 4.9 @ (202.0, 13.3), r 4.9 @ (359.2, 13.6), r 4.8 @ (44.0, 14.2)",
+  "- **Closed boxes:** 2",
+  "- **Dots (junctions):** 6",
+  "- **Words (OCR):** 2 in 2 lines: lu · 12"
+ ]
+}

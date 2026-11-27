@@ -1,0 +1,73 @@
+{
+ "drawing": "Consoles/1970-1979/790236 - Maryland L3242A/1979 - 790236 - 790236-04-004 - TYPICAL AUDIO PAIR CONNECTION (2).jpg",
+ "version": 1,
+ "trace": "_traces/131fc4d10eb49bde.svg",
+ "sheet": {
+  "number": "790236-04-004",
+  "title": "Typical Audio Pair Connection",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.6, 0.0, 305.3, 426.3],
+ "outlines": {
+  "line": {"rings": 410, "straight": {"n": 5425, "mm": 7501.8}, "curved": {"n": 765, "mm": 859.9}},
+  "text": {"rings": 287, "straight": {"n": 1701, "mm": 1805.2}, "curved": {"n": 577, "mm": 818.1}}
+ },
+ "circles": [{"c": [213.9, 404.3], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}],
+ "boxes": [
+  {"mm": [209.4, 313.9, 219.1, 318.2], "w": 9.7, "h": 4.3, "from": "ring"},
+  {"mm": [209.6, 310.0, 219.1, 313.7], "w": 9.5, "h": 3.7, "from": "ring"},
+  {"mm": [3.2, 44.9, 22.2, 52.2], "w": 19.0, "h": 7.3, "from": "ring"},
+  {"mm": [3.5, 18.6, 22.7, 25.9], "w": 19.2, "h": 7.3, "from": "ring"},
+  {"mm": [0.9, 18.6, 3.0, 25.7], "w": 2.2, "h": 7.1, "from": "ring"}
+ ],
+ "text": {
+  "words": 36,
+  "lines": [
+   {"mm": [232.1, 416.7, 263.4, 425.3], "text": "LEGEND"},
+   {"mm": [231.9, 402.4, 238.4, 406.3], "text": "NO"},
+   {"mm": [240.5, 402.7, 266.9, 407.0], "text": "CONNECTION"},
+   {"mm": [231.9, 388.8, 273.8, 393.2], "text": "STRAP OR JUMPER"},
+   {"mm": [231.9, 383.4, 258.4, 387.8], "text": "CONNECTION"},
+   {"mm": [204.9, 370.1, 224.3, 374.4], "text": "TB4/21,22"},
+   {"mm": [232.3, 370.5, 276.1, 374.8], "text": "TYPIcAL AUDIO PAIR"},
+   {"mm": [231.9, 365.1, 269.7, 369.9], "text": "CONNECTION To"},
+   {"mm": [232.3, 359.7, 252.8, 364.0], "text": "TERMINAL"},
+   {"mm": [254.5, 360.3, 269.0, 364.7], "text": "BLOCK"},
+   {"mm": [232.3, 354.9, 263.6, 359.3], "text": "PINS 21 AND 22"},
+   {"mm": [232.3, 341.3, 254.5, 345.7], "text": "STRAP OR"},
+   {"mm": [255.6, 342.0, 272.2, 345.8], "text": "JUMPER"},
+   {"mm": [231.9, 335.9, 277.6, 341.2], "text": "CONNECTED To JACK"},
+   {"mm": [232.3, 331.2, 273.8, 335.7], "text": "NORMAL CONTACTS"},
+   {"mm": [232.3, 315.0, 271.8, 319.3], "text": "STRAP OR JUMPER"},
+   {"mm": [232.3, 310.0, 256.5, 314.4], "text": "CONNECTED"},
+   {"mm": [258.4, 310.0, 277.2, 314.8], "text": "To JACK"},
+   {"mm": [232.3, 304.6, 264.7, 309.9], "text": "Tip' CONTACTS"},
+   {"mm": [24.6, 109.2, 34.3, 113.1], "text": "7b9"},
+   {"mm": [27.2, 104.5, 36.9, 108.8], "text": "2(5)_"},
+   {"mm": [27.9, 100.6, 35.0, 104.4], "text": "39"},
+   {"mm": [4.1, 96.3, 37.6, 100.6], "text": "9,i0() 2,4(5)"},
+   {"mm": [28.3, 82.3, 36.5, 85.6], "text": "BiO"},
+   {"mm": [5.6, 77.9, 17.9, 82.3], "text": "1,86)"},
+   {"mm": [26.1, 78.6, 36.5, 82.4], "text": "2 (5)"},
+   {"mm": [25.0, 70.0, 37.6, 74.3], "text": "2405)"}
+  ]
+ },
+ "dots": [{"c": [25.0, 135.0], "r": 0.6, "lines": 0}],
+ "summary": [
+  "- **Sheet:** layout 790236-04-004, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 1–305 mm across, 0–426 mm up",
+  "- **Outlines:** line 410 rings, 5,425 straight (7,502 mm) / 765 curved (860 mm); text 287 rings, 1,701 straight (1,805 mm) / 577 curved (818 mm)",
+  "- **Circles and arcs:** 1 circles, 0 arcs; largest r 1.4 @ (213.9, 404.3)",
+  "- **Closed boxes:** 5",
+  "- **Dots (junctions):** 1",
+  "- **Words (OCR):** 36 in 27 lines: LEGEND · NO · CONNECTION · STRAP OR JUMPER · CONNECTION · TB4/21,22 · TYPIcAL AUDIO PAIR · CONNECTION To · TERMINAL · BLOCK · PINS 21 AND 22 · STRAP OR"
+ ]
+}
