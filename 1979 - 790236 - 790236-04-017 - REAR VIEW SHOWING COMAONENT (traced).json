@@ -1,0 +1,113 @@
+{
+ "drawing": "Consoles/1970-1979/790236 - Maryland L3242A/1979 - 790236 - 790236-04-017 - REAR VIEW SHOWING COMAONENT.jpg",
+ "version": 1,
+ "trace": "_traces/b94d40847cef160f.svg",
+ "sheet": {
+  "number": "790236-04-017",
+  "title": "Console Rear View Shbwing Comanent Layout",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [-0.2, -0.2, 365.5, 286.7],
+ "outlines": {
+  "line": {"rings": 497, "straight": {"n": 6669, "mm": 8074.6}, "curved": {"n": 956, "mm": 1018.9}},
+  "text": {"rings": 160, "straight": {"n": 1206, "mm": 1437.4}, "curved": {"n": 380, "mm": 558.6}},
+  "tb": {"rings": 23, "straight": {"n": 232, "mm": 374.2}, "curved": {"n": 54, "mm": 73.8}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [18.6, 173.2, 32.8, 177.8], "w": 14.2, "h": 4.7, "from": "ring"},
+  {"mm": [33.0, 129.4, 49.4, 177.8], "w": 16.4, "h": 48.5, "from": "ring", "words": ["TBI/", "MOTIoN", "CT"]},
+  {"mm": [49.7, 135.1, 82.0, 172.9], "w": 32.4, "h": 37.8, "from": "ring"},
+  {"mm": [18.6, 135.2, 33.0, 172.7], "w": 14.5, "h": 37.6, "from": "ring"},
+  {"mm": [49.9, 129.5, 82.0, 135.0], "w": 32.2, "h": 5.5, "from": "ring"},
+  {"mm": [18.8, 129.5, 33.0, 134.7], "w": 14.2, "h": 5.2, "from": "ring"},
+  {"mm": [280.7, 63.7, 293.4, 70.0], "w": 12.7, "h": 6.3, "from": "ring", "words": ["APP"], "in_title_block": true},
+  {"mm": [214.8, 63.0, 280.2, 69.7], "w": 65.4, "h": 6.7, "from": "ring", "words": ["REVISION"], "in_title_block": true},
+  {"mm": [187.8, 63.0, 200.8, 69.1], "w": 13.0, "h": 6.0, "from": "ring", "words": ["ISSUE"], "in_title_block": true},
+  {"mm": [201.4, 63.0, 214.2, 69.1], "w": 12.7, "h": 6.0, "from": "ring", "words": ["DATE"], "in_title_block": true},
+  {"mm": [155.0, 44.3, 293.4, 62.8], "w": 138.4, "h": 18.5, "from": "ring", "words": ["WARD-BECK", "WBS", "sysTEMS"], "in_title_block": true},
+  {
+   "mm": [188.0, 18.1, 293.6, 44.9],
+   "w": 105.6,
+   "h": 26.8,
+   "from": "ring",
+   "words": ["L3242A", "CONSOLE", "REAR", "View", "LAYoUT"],
+   "in_title_block": true
+  },
+  {"mm": [155.0, 37.8, 187.6, 44.0], "w": 32.6, "h": 6.3, "from": "ring", "words": ["DRN", "Srh"], "in_title_block": true},
+  {"mm": [155.0, 31.1, 187.6, 37.6], "w": 32.6, "h": 6.5, "from": "ring", "words": ["ENG", "Srh"], "in_title_block": true},
+  {"mm": [155.0, 24.6, 187.6, 30.8], "w": 32.6, "h": 6.2, "from": "ring", "words": ["CKD."], "in_title_block": true},
+  {"mm": [155.0, 18.1, 187.6, 24.2], "w": 32.6, "h": 6.1, "from": "ring", "words": ["APP"], "in_title_block": true},
+  {"mm": [267.9, 5.8, 293.8, 18.7], "w": 25.9, "h": 12.9, "from": "ring", "words": ["ISSUE"]},
+  {"mm": [201.6, 5.2, 267.5, 18.4], "w": 65.9, "h": 13.2, "from": "ring", "words": ["790236-04-017"]},
+  {"mm": [188.1, 5.2, 201.0, 17.7], "w": 12.9, "h": 12.5, "from": "ring", "words": ["Bi"]},
+  {"mm": [155.2, 5.2, 187.6, 17.5], "w": 32.4, "h": 12.3, "from": "ring", "words": ["SCALE"]}
+ ],
+ "text": {
+  "words": 27,
+  "lines": [
+   {"mm": [3.5, 162.6, 16.4, 168.1], "text": "Tbio"},
+   {"mm": [34.3, 163.0, 46.6, 168.5], "text": "TBI/"},
+   {"mm": [34.3, 155.0, 48.4, 159.3], "text": "MOTIoN"},
+   {"mm": [36.5, 150.1, 46.2, 153.9], "text": "CT"},
+   {"mm": [201.7, 69.7, 214.0, 74.1], "text": "Sep-71"},
+   {"mm": [188.7, 63.7, 213.5, 68.0], "text": "ISSUE DATE"},
+   {"mm": [238.4, 64.3, 257.8, 68.7], "text": "REVISION"},
+   {"mm": [283.0, 64.3, 291.7, 68.7], "text": "APP"},
+   {"mm": [164.1, 48.8, 196.5, 56.9], "text": "WBS"},
+   {"mm": [205.1, 50.5, 288.4, 57.0], "text": "WARD-BECK sysTEMS"},
+   {"mm": [156.3, 38.9, 179.4, 42.7], "text": "DRN Srh"},
+   {"mm": [209.0, 35.4, 259.5, 41.9], "text": "L3242A CONSOLE"},
+   {"mm": [155.2, 31.7, 179.0, 36.5], "text": "ENG Srh"},
+   {"mm": [201.9, 26.1, 231.9, 32.6], "text": "REAR View"},
+   {"mm": [155.7, 25.5, 166.0, 30.3], "text": "CKD."},
+   {"mm": [156.7, 19.0, 165.4, 23.3], "text": "APP"},
+   {"mm": [228.6, 19.4, 252.2, 26.4], "text": "LAYoUT"},
+   {"mm": [164.9, 13.0, 177.9, 17.3], "text": "SCALE"},
+   {"mm": [192.6, 6.7, 201.9, 14.8], "text": "Bi"},
+   {"mm": [207.0, 8.0, 253.3, 15.9], "text": "790236-04-017"},
+   {"mm": [275.1, 13.4, 287.4, 17.7], "text": "ISSUE"}
+  ],
+  "scale": null
+ },
+ "title_block": {
+  "mm": [146.6, 6.8, 300.4, 74.7],
+  "from": "title-block words (training set)",
+  "text": [
+   "Sep-71",
+   "ISSUE DATE",
+   "REVISION",
+   "APP",
+   "WBS",
+   "WARD-BECK sysTEMS",
+   "DRN Srh",
+   "L3242A CONSOLE",
+   "ENG Srh",
+   "REAR View",
+   "CKD.",
+   "APP",
+   "LAYoUT",
+   "SCALE",
+   "Bi",
+   "790236-04-017",
+   "ISSUE"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 790236-04-017, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–366 mm across, 0–287 mm up",
+  "- **Outlines:** line 497 rings, 6,669 straight (8,075 mm) / 956 curved (1,019 mm); text 160 rings, 1,206 straight (1,437 mm) / 380 curved (559 mm); tb 23 rings, 232 straight (374 mm) / 54 curved (73.8 mm)",
+  "- **Closed boxes:** 20 (10 in the title block); named: TBI/ MOTIoN CT; ISSUE; 790236-04-017; Bi; SCALE",
+  "- **Words (OCR):** 27 in 21 lines: Tbio · TBI/ · MOTIoN · CT · Sep-71 · ISSUE DATE · REVISION · APP · WBS · WARD-BECK sysTEMS · DRN Srh · L3242A CONSOLE",
+  "- **Title block:** (147, 7)–(300, 75) mm: Sep-71 · ISSUE DATE · REVISION · APP · WBS · WARD-BECK sysTEMS · DRN Srh · L3242A CONSOLE · ENG Srh · REAR View · CKD. · APP · LAYoUT · SCALE · Bi · 790236-04-017 · ISSUE"
+ ]
+}

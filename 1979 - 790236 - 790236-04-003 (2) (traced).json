@@ -1,0 +1,51 @@
+{
+ "drawing": "Consoles/1970-1979/790236 - Maryland L3242A/1979 - 790236 - 790236-04-003 (2).jpg",
+ "version": 1,
+ "trace": "_traces/b441efbcf7c70746.svg",
+ "sheet": {
+  "number": "790236-04-003",
+  "title": "",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 180,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [-0.1, -0.2, 305.3, 431.8],
+ "outlines": {
+  "line": {"rings": 411, "straight": {"n": 5325, "mm": 9099.3}, "curved": {"n": 856, "mm": 1095.1}},
+  "text": {"rings": 217, "straight": {"n": 1433, "mm": 1604.1}, "curved": {"n": 477, "mm": 685.0}}
+ },
+ "circles": [{"c": [217.5, 28.4], "r": 3.0, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}],
+ "boxes": [
+  {"mm": [16.4, 145.1, 35.4, 152.6], "w": 19.0, "h": 7.6, "from": "ring"},
+  {"mm": [16.4, 110.8, 35.4, 118.3], "w": 19.0, "h": 7.6, "from": "ring"},
+  {"mm": [16.6, 84.0, 35.4, 91.8], "w": 18.8, "h": 7.8, "from": "ring"},
+  {"mm": [286.3, 65.6, 299.0, 71.9], "w": 12.7, "h": 6.3, "from": "ring"},
+  {"mm": [220.4, 65.2, 285.9, 71.7], "w": 65.4, "h": 6.5, "from": "ring"},
+  {"mm": [207.3, 65.2, 220.0, 71.2], "w": 12.7, "h": 6.0, "from": "ring"},
+  {"mm": [193.9, 65.0, 206.8, 71.0], "w": 13.0, "h": 6.0, "from": "ring"},
+  {"mm": [161.3, 46.4, 299.0, 64.8], "w": 137.7, "h": 18.4, "from": "ring"},
+  {"mm": [16.8, 39.9, 36.1, 47.5], "w": 19.2, "h": 7.6, "from": "ring"},
+  {"mm": [193.9, 20.1, 299.0, 46.6], "w": 105.1, "h": 26.6, "from": "ring"},
+  {"mm": [161.3, 39.7, 193.7, 46.0], "w": 32.4, "h": 6.3, "from": "ring"},
+  {"mm": [161.3, 33.0, 193.7, 39.3], "w": 32.4, "h": 6.3, "from": "ring"},
+  {"mm": [161.3, 19.6, 193.8, 26.1], "w": 32.5, "h": 6.5, "from": "ring"},
+  {"mm": [273.5, 7.6, 299.2, 20.3], "w": 25.7, "h": 12.7, "from": "ring"},
+  {"mm": [207.5, 7.1, 272.9, 19.9], "w": 65.4, "h": 12.8, "from": "ring"},
+  {"mm": [194.1, 7.1, 207.0, 19.4], "w": 13.0, "h": 12.3, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 790236-04-003, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px), turned 180°",
+  "- **Ink extent:** 0–305 mm across, 0–432 mm up",
+  "- **Outlines:** line 411 rings, 5,325 straight (9,099 mm) / 856 curved (1,095 mm); text 217 rings, 1,433 straight (1,604 mm) / 477 curved (685 mm)",
+  "- **Circles and arcs:** 1 circles, 0 arcs; largest r 3.0 @ (217.5, 28.4)",
+  "- **Closed boxes:** 16"
+ ]
+}
